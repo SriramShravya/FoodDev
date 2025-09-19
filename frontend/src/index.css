@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=Chelsea+Market&family=Outfit:wght@100..900&family=Shadows+Into+Light+Two&display=swap');
+/*import is from outfit fonts*/
+*{
+  padding:0;
+  margin:0;
+  box-sizing:border-box;
+  font-family: 'Outfit', sans-serif;
+  scroll-behavior: smooth;/*when clicked on home goes to home for that scroll it is smooth*/
+}
+body{
+  min-height:100vh;
+}
+a{
+  text-decoration: none;
+  color:inherit;
+}
+.app{
+  width: 80%;
+  margin: auto;
+
+}
+@keyframes fadeIn{/*fade in animation used in Header.css heas=der components*/
+  0%{
+    opacity: 0;
+  }
+  100%{
+    opacity: 1;
+  }
+}

@@ -1,0 +1,93 @@
+.order-success {
+  text-align: center;
+  padding: 60px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #fff5f0;
+  color: #333;
+}
+
+.order-success h1 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: tomato;
+}
+
+.order-success p {
+  font-size: 1.1rem;
+  margin-bottom: 20px;
+}
+
+.order-success button {
+  background-color: tomato;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  font-size: 1rem;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.order-success button:hover {
+  background-color: #e5532d;
+}
+
+.order-success a {
+  display: inline-block;
+  margin-top: 15px;
+  font-size: 1rem;
+  color: tomato;
+  text-decoration: underline;
+  transition: color 0.3s ease;
+}
+
+.order-success a:hover {
+  color: #e5532d;
+}
+
+/* Responsive styles */
+@media (max-width: 768px) {
+  .order-success {
+    padding: 40px 20px;
+  }
+  
+  .order-success h1 {
+    font-size: 1.6rem;
+  }
+  
+  .order-success p {
+    font-size: 1rem;
+  }
+  
+  .order-success button {
+    padding: 10px 20px;
+    font-size: 0.9rem;
+  }
+  
+  .order-success a {
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .order-success {
+    padding: 30px 15px;
+  }
+  
+  .order-success h1 {
+    font-size: 1.4rem;
+  }
+  
+  .order-success p {
+    font-size: 0.95rem;
+  }
+  
+  .order-success button {
+    padding: 8px 16px;
+    font-size: 0.85rem;
+  }
+  
+  .order-success a {
+    font-size: 0.85rem;
+  }
+}
